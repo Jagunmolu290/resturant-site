@@ -1,0 +1,126 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>JAGUNS EAT&RUN RESTAURANT</title>
+
+  <!-- Internal CSS for basic colors/fonts -->
+  <style>
+    body {
+      margin: 0;
+      font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+      background-color: #eaeaea;
+      display: flex;
+      justify-content: center;
+      align-items: center;
+      min-height: 100vh; /* full screen height */
+    }
+
+    /* Responsive A5 container */
+    .a5-container {
+      width: 100%;
+      max-width: 595px;   /* A5 width */
+      aspect-ratio: 595 / 842; /* keep A5 proportion */
+      background: white;
+      border: 2px solid #ccc;
+      box-shadow: 0 6px 15px rgba(0,0,0,0.3);
+      overflow-y: auto;
+      position: relative;
+    }
+
+    header {
+      background-color: #ff5f6d;
+      color: white;
+      text-align: center;
+      padding: 15px;
+      font-size: 1.6em;
+      font-weight: bold;
+      text-transform: uppercase;
+    }
+
+    h2 {
+      color: #ff5f6d;
+      margin-bottom: 10px;
+    }
+
+    nav {
+      background: #333;
+      text-align: center;
+      padding: 8px;
+    }
+
+    nav a {
+      color: white;
+      margin: 0 10px;
+      text-decoration: none;
+      font-size: 1em;
+    }
+
+    nav a:hover {
+      color: #ff5f6d;
+    }
+
+    footer {
+      background: #333;
+      color: white;
+      padding: 8px;
+      text-align: center;
+      font-size: 0.8em;
+    }
+  </style>
+
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <div class="a5-container">
+    <header>
+      JAGUNS EAT&RUN RESTAURANT
+    </header>
+
+    <nav>
+      <a href="#menu">Menu</a>
+      <a href="#about">About Us</a>
+      <a href="#contact">Contact</a>
+    </nav>
+
+    <section id="menu">
+      <h2>🍴 Our Menu</h2>
+      <div class="menu-list">
+        <div class="menu-item">
+          <img src="https://upload.wikimedia.org/wikipedia/commons/1/17/Pounded_yam_served_with_egusi_soup.jpg" alt="Swallow" class="menu-img">
+          <h3>Swallow</h3>
+        </div>
+        <div class="menu-item">
+          <img src="https://upload.wikimedia.org/wikipedia/commons/2/2e/Jollof_Rice_with_Fish.jpg" alt="Rice" class="menu-img">
+          <h3>Rice</h3>
+        </div>
+        <div class="menu-item">
+          <img src="https://upload.wikimedia.org/wikipedia/commons/3/33/Soft_drinks.jpg" alt="Soft Drinks" class="menu-img">
+          <h3>Soft Drinks</h3>
+        </div>
+      </div>
+    </section>
+
+    <section id="about">
+      <h2>👨‍🍳 About Us</h2>
+      <p>
+        At <strong>JAGUNS EAT&RUN RESTAURANT</strong>, we serve different kinds of delicacies to satisfy your hunger.<br>
+        Whether you crave traditional dishes or refreshing drinks, we’ve got something for everyone.
+      </p>
+    </section>
+
+    <section id="contact">
+      <h2>📞 Contact Us</h2>
+      <p><strong>HND Computer Science</strong></p>
+      <p>📱 07010913170</p>
+    </section>
+
+    <footer>
+      &copy; 2025 Jagunmolu Group of Company | Designed by Jagunmolu❤️
+    </footer>
+  </div>
+
+</body>
+</html>
